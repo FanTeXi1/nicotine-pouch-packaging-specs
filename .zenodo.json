@@ -1,0 +1,31 @@
+{
+  "title": "Nicotine Pouch Packaging, Carton & Strength-Labeling Benchmark Dataset",
+  "upload_type": "dataset",
+  "description": "Machine-readable B2B packaging counts, master carton gross weight estimates (30 g/can baseline), flavor family taxonomy, and raw listed nicotine strength metadata across 131 oral nicotine pouch SKUs (ZYN, VELO, White Fox, PABLO, KILLA). Explicitly preserves unverified fields as null. Upstream canonical catalog: https://pouchdesk.com/catalog.json.",
+  "creators": [
+    {
+      "name": "PouchDesk Technical Catalog Team",
+      "affiliation": "PouchDesk"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "nicotine pouches",
+    "packaging specifications",
+    "master carton weights",
+    "HS 2404.91",
+    "supply chain open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://pouchdesk.com/catalog.json",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://pouchdesk.com/guides",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote"
+    }
+  ]
+}

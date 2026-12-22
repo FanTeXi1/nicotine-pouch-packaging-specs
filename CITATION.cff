@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Nicotine Pouch Packaging, Carton & Strength-Labeling Benchmark Dataset"
+message: "If you use this open packaging dataset or schema, please cite it using these metadata."
+type: dataset
+authors:
+  - name: "PouchDesk Technical Catalog Team"
+    website: "https://pouchdesk.com"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: CC-BY-4.0
+url: "https://pouchdesk.com/catalog.json"
+repository-code: "https://github.com/<org>/nicotine-pouch-packaging-specs"
+keywords:
+  - nicotine pouches
+  - packaging specifications
+  - carton logistics
+  - HS 2404.91
+  - open data

@@ -1,0 +1,19 @@
+name: Validate Packaging Specs Dataset
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '0 6 * * 1' # Weekly Monday UTC schema sanity check
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run dataset integrity & compliance validation
+        run: node scripts/validate.mjs

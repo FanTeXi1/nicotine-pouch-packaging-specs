@@ -1,0 +1,74 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "nicotine-pouch-packaging-specs",
+  "title": "Nicotine Pouch Packaging, Carton & Strength-Labeling Benchmark Dataset",
+  "description": "Unpriced B2B packaging counts, master carton gross-weight estimates, flavor classifications, and raw listed nicotine strength metadata across 131 SKUs (ZYN, VELO, White Fox, PABLO, KILLA).",
+  "version": "1.0.0",
+  "homepage": "https://pouchdesk.com/guide/packaging",
+  "keywords": [
+    "nicotine-pouches",
+    "packaging-specifications",
+    "master-carton",
+    "logistics",
+    "hs-2404-91",
+    "open-data"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PouchDesk Live B2B Catalog JSON",
+      "path": "https://pouchdesk.com/catalog.json"
+    },
+    {
+      "title": "PouchDesk Technical & Compliance Guides",
+      "path": "https://pouchdesk.com/guides"
+    }
+  ],
+  "resources": [
+    {
+      "name": "packaging-specs-csv",
+      "path": "data/packaging-specs.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": "sku",
+        "fields": [
+          { "name": "sku", "type": "string", "constraints": { "required": true, "unique": true } },
+          { "name": "brand", "type": "string", "constraints": { "required": true } },
+          { "name": "name", "type": "string", "constraints": { "required": true } },
+          { "name": "zh", "type": "string", "constraints": { "required": true } },
+          { "name": "line", "type": "string" },
+          { "name": "listedMg", "type": "number" },
+          { "name": "flavorFamily", "type": "string", "constraints": { "required": true } },
+          { "name": "cansPerPack", "type": "integer" },
+          { "name": "cansPerCarton", "type": "integer" },
+          { "name": "estimatedCartonKg", "type": "number" },
+          { "name": "supplyStatus", "type": "string", "constraints": { "required": true } },
+          { "name": "verifyArt", "type": "boolean", "constraints": { "required": true } },
+          { "name": "url", "type": "string", "format": "uri", "constraints": { "required": true } }
+        ]
+      }
+    },
+    {
+      "name": "carton-matrix-csv",
+      "path": "data/carton-matrix.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "strength-conversion-reference-csv",
+      "path": "data/strength-conversion-reference.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    }
+  ]
+}

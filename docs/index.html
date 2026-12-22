@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nicotine Pouch Packaging, Carton &amp; Strength-Labeling Dataset (131 SKUs)</title>
+  <meta name="description" content="Open CC-BY-4.0 CSV/JSON dataset of oral nicotine pouch sleeve counts, master carton specs (240-540 cans), gross weight estimates, and listed mg labels across 131 SKUs.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org/",
+    "@type": "Dataset",
+    "name": "Nicotine Pouch Packaging, Carton & Strength-Labeling Benchmark Dataset",
+    "description": "Open, unpriced B2B dataset documenting SKU-level sleeve counts, master carton capacities (240 to 540 cans), estimated gross weights (30 g/can baseline), flavor families, and raw listed nicotine strength figures across 131 SKUs (ZYN, VELO, White Fox, PABLO, KILLA).",
+    "url": "https://github.com/<org>/nicotine-pouch-packaging-specs",
+    "version": "1.0.0",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "isAccessibleForFree": true,
+    "inLanguage": ["en", "zh-Hans"],
+    "keywords": ["nicotine pouches", "packaging specifications", "master carton weights", "HS 2404.91", "open dataset"],
+    "creator": {
+      "@type": "Organization",
+      "name": "PouchDesk",
+      "url": "https://pouchdesk.com"
+    },
+    "isBasedOn": "https://pouchdesk.com/catalog.json",
+    "variableMeasured": [
+      "Listed nicotine strength (mg)",
+      "Cans per pack/sleeve",
+      "Cans per master carton",
+      "Estimated carton gross weight (kg)",
+      "Flavor family taxonomy"
+    ],
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://pouchdesk.com/catalog.json"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://raw.githubusercontent.com/<org>/nicotine-pouch-packaging-specs/main/data/packaging-specs.csv"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <main>
+    <h1>Nicotine Pouch Packaging, Carton &amp; Strength-Labeling Benchmark Dataset</h1>
+    <p>Machine-readable reference covering 131 oral nicotine pouch SKUs across ZYN, VELO, White Fox, PABLO, and KILLA (WCO HS <code>2404.91</code>). Adult-only B2B reference; zero unit pricing.</p>
+    <ul>
+      <li><a href="https://pouchdesk.com/catalog.json">Live Canonical JSON Feed (pouchdesk.com/catalog.json)</a></li>
+      <li><a href="https://raw.githubusercontent.com/<org>/nicotine-pouch-packaging-specs/main/data/packaging-specs.csv">Download CSV (131 SKUs)</a></li>
+      <li><a href="https://pouchdesk.com/guides">Technical &amp; Regulatory Reference Guides (pouchdesk.com/guides)</a></li>
+      <li><a href="https://github.com/<org>/nicotine-pouch-packaging-specs">GitHub Repository &amp; JSON Schema</a></li>
+    </ul>
+  </main>
+</body>
+</html>

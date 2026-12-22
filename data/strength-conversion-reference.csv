@@ -1,0 +1,10 @@
+concentration_mg_per_g,pouch_weight_g,calculated_mg_per_pouch,typical_format_example
+10,0.40,4.0,Mini Dry light tier
+15,0.40,6.0,Mini Dry standard tier
+16,0.60,9.6,Slim Moist regular tier
+20,0.50,10.0,Poland statutory 20 mg/g ceiling at 0.50 g pouch
+20,0.60,12.0,Poland 20 mg/g & Czechia 12 mg/pouch alignment at 0.60 g
+20,0.70,14.0,EU Slim Moist strong tier
+30,0.60,18.0,High-strength slim tier
+50,0.60,30.0,50 mg/g label converted at 0.60 g pouch weight
+50,0.80,40.0,50 mg/g label converted at 0.80 g large pouch weight

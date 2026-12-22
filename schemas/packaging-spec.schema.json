@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pouchdesk.com/schemas/packaging-spec.schema.json",
+  "title": "Nicotine Pouch Packaging & Labeling Specification Record",
+  "description": "Unpriced B2B packaging, master carton, and listed strength specification for oral nicotine pouches (WCO HS 2404.91).",
+  "type": "object",
+  "required": [
+    "sku",
+    "brand",
+    "name",
+    "zh",
+    "listedMg",
+    "flavorFamily",
+    "cansPerPack",
+    "cansPerCarton",
+    "estimatedCartonKg",
+    "supplyStatus",
+    "verifyArt",
+    "url"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "sku": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}[0-9]{2,3}$",
+      "description": "Unique SKU identifier (e.g., US04, EU22, VL15, WF02, PB02, KL02)."
+    },
+    "brand": {
+      "type": "string",
+      "enum": ["ZYN", "VELO", "White Fox", "PABLO", "KILLA"]
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "zh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "line": {
+      "type": "string",
+      "default": ""
+    },
+    "listedMg": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Raw listed mg figure from supplier spec sheet; null when unconfirmed. Basis (mg/g vs mg/pouch) must be verified per SKU."
+    },
+    "flavorFamily": {
+      "type": "string",
+      "enum": ["mint", "fruit", "citrus", "ice", "other"]
+    },
+    "cansPerPack": {
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 50
+    },
+    "cansPerCarton": {
+      "type": ["integer", "null"],
+      "minimum": 10,
+      "maximum": 2000
+    },
+    "estimatedCartonKg": {
+      "type": ["number", "null"],
+      "minimum": 0.1,
+      "description": "Estimated gross weight in kg calculated at 30 g/can baseline when cansPerCarton is confirmed."
+    },
+    "supplyStatus": {
+      "type": "string",
+      "enum": ["production_required", "availability_on_request"]
+    },
+    "verifyArt": {
+      "type": "boolean",
+      "description": "True when packaging photo must be confirmed before order fulfillment."
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://pouchdesk\\.com/products/[a-z0-9-]+$"
+    }
+  }
+}
