@@ -10,6 +10,9 @@ if (items.length < 100) throw new Error(`Expected >=100 SKUs, found ${items.leng
 if (/"[^"]*(?:price|subtotal|cents|cost|currency)[^"]*"|\$\d+\.\d{2}/i.test(rawText)) {
   throw new Error('Compliance violation: unit pricing pattern detected in dataset')
 }
+if (/[\u4e00-\u9fff]/.test(rawText)) {
+  throw new Error('Locale hygiene violation: unexpected CJK character detected in dataset')
+}
 if (!items.some(r => r.verifyArt)) {
   throw new Error('Mapping drift guard: expected >=1 verifyArt: true record (check upstream verifyPackagingPhoto mapping)')
 }
@@ -20,6 +23,9 @@ for (const row of items) {
   if (seen.has(row.sku)) throw new Error(`Duplicate SKU: ${row.sku}`)
   seen.add(row.sku)
   if (!BRANDS.has(row.brand)) throw new Error(`Unknown brand on ${row.sku}: ${row.brand}`)
+  if (row.edition !== null && row.edition !== 'US' && row.edition !== 'EU') {
+    throw new Error(`Invalid edition on ${row.sku}: ${row.edition}`)
+  }
   if (!FAMILIES.has(row.flavorFamily)) throw new Error(`Unknown flavorFamily on ${row.sku}: ${row.flavorFamily}`)
   if (row.cansPerCarton !== null) {
     const expectedKg = Number(((row.cansPerCarton * 30) / 1000).toFixed(1))

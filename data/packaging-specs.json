@@ -1,14 +1,21 @@
 {
   "source": "https://pouchdesk.com/catalog.json",
-  "syncedAt": "2026-12-22T07:28:44.425Z",
+  "languages": [
+    "en",
+    "es",
+    "de",
+    "sv",
+    "pl"
+  ],
+  "syncedAt": "2026-12-22T08:15:48.285Z",
   "count": 131,
   "gramsPerCanEstimate": 30,
   "items": [
     {
       "sku": "EU09",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Lemon Spritz",
-      "zh": "柠檬汽水",
       "line": "New Feel",
       "listedMg": 6.5,
       "flavorFamily": "citrus",
@@ -22,8 +29,8 @@
     {
       "sku": "VL15",
       "brand": "VELO",
+      "edition": null,
       "name": "Peppermint Storm",
-      "zh": "薄荷风暴",
       "line": "",
       "listedMg": 10.9,
       "flavorFamily": "mint",
@@ -37,8 +44,8 @@
     {
       "sku": "PB05",
       "brand": "PABLO",
+      "edition": null,
       "name": "Grape Ice",
-      "zh": "葡萄冰",
       "line": "",
       "listedMg": 50,
       "flavorFamily": "fruit",
@@ -52,8 +59,8 @@
     {
       "sku": "US05",
       "brand": "ZYN",
+      "edition": "US",
       "name": "Wintergreen",
-      "zh": "冬青",
       "line": "",
       "listedMg": 6,
       "flavorFamily": "mint",
@@ -67,8 +74,8 @@
     {
       "sku": "VL04",
       "brand": "VELO",
+      "edition": null,
       "name": "Ruby Berry",
-      "zh": "红宝石莓",
       "line": "",
       "listedMg": null,
       "flavorFamily": "fruit",
@@ -82,8 +89,8 @@
     {
       "sku": "KL02",
       "brand": "KILLA",
+      "edition": null,
       "name": "Cold Mint",
-      "zh": "冰薄荷",
       "line": "",
       "listedMg": null,
       "flavorFamily": "mint",
@@ -97,8 +104,8 @@
     {
       "sku": "EU12",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Dark Frost",
-      "zh": "黑暗冰霜",
       "line": "New Feel",
       "listedMg": 11,
       "flavorFamily": "ice",
@@ -112,8 +119,8 @@
     {
       "sku": "WF02",
       "brand": "White Fox",
+      "edition": null,
       "name": "Slim Double Mint",
-      "zh": "纤细双重薄荷",
       "line": "",
       "listedMg": 12,
       "flavorFamily": "mint",
@@ -127,8 +134,8 @@
     {
       "sku": "VL17",
       "brand": "VELO",
+      "edition": null,
       "name": "Mango Flame",
-      "zh": "芒果火焰",
       "line": "",
       "listedMg": 10,
       "flavorFamily": "fruit",
@@ -142,8 +149,8 @@
     {
       "sku": "WF04",
       "brand": "White Fox",
+      "edition": null,
       "name": "Mint",
-      "zh": "薄荷",
       "line": "",
       "listedMg": 12,
       "flavorFamily": "mint",
@@ -157,8 +164,8 @@
     {
       "sku": "US04",
       "brand": "ZYN",
+      "edition": "US",
       "name": "Cool Mint",
-      "zh": "冰薄荷",
       "line": "",
       "listedMg": 6,
       "flavorFamily": "mint",
@@ -172,8 +179,8 @@
     {
       "sku": "EU07",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Black Cherry",
-      "zh": "黑樱桃",
       "line": "Mini",
       "listedMg": 6,
       "flavorFamily": "fruit",
@@ -187,8 +194,8 @@
     {
       "sku": "VL16",
       "brand": "VELO",
+      "edition": null,
       "name": "Crispy Peppermint",
-      "zh": "清脆薄荷",
       "line": "",
       "listedMg": 10,
       "flavorFamily": "mint",
@@ -202,8 +209,8 @@
     {
       "sku": "PB13",
       "brand": "PABLO",
+      "edition": null,
       "name": "Ice Cold",
-      "zh": "冰爽",
       "line": "",
       "listedMg": 50,
       "flavorFamily": "ice",
@@ -217,8 +224,8 @@
     {
       "sku": "EU10",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Fresh Mint",
-      "zh": "新鲜薄荷",
       "line": "New Feel",
       "listedMg": 6.5,
       "flavorFamily": "mint",
@@ -232,8 +239,8 @@
     {
       "sku": "KL08",
       "brand": "KILLA",
+      "edition": null,
       "name": "Blueberry",
-      "zh": "蓝莓",
       "line": "",
       "listedMg": null,
       "flavorFamily": "fruit",
@@ -247,8 +254,8 @@
     {
       "sku": "US02",
       "brand": "ZYN",
+      "edition": "US",
       "name": "Citrus",
-      "zh": "柑橘",
       "line": "",
       "listedMg": 6,
       "flavorFamily": "citrus",
@@ -262,8 +269,8 @@
     {
       "sku": "US03",
       "brand": "ZYN",
+      "edition": "US",
       "name": "Spearmint",
-      "zh": "留兰香薄荷",
       "line": "",
       "listedMg": 6,
       "flavorFamily": "mint",
@@ -277,8 +284,8 @@
     {
       "sku": "US06",
       "brand": "ZYN",
+      "edition": "US",
       "name": "Chill",
-      "zh": "清凉",
       "line": "",
       "listedMg": 6,
       "flavorFamily": "ice",
@@ -292,8 +299,8 @@
     {
       "sku": "US07",
       "brand": "ZYN",
+      "edition": "US",
       "name": "Smooth",
-      "zh": "柔和",
       "line": "",
       "listedMg": 6,
       "flavorFamily": "other",
@@ -307,8 +314,8 @@
     {
       "sku": "US08",
       "brand": "ZYN",
+      "edition": "US",
       "name": "Peppermint",
-      "zh": "胡椒薄荷",
       "line": "",
       "listedMg": 6,
       "flavorFamily": "mint",
@@ -322,8 +329,8 @@
     {
       "sku": "US09",
       "brand": "ZYN",
+      "edition": "US",
       "name": "Coffee",
-      "zh": "咖啡",
       "line": "",
       "listedMg": 6,
       "flavorFamily": "other",
@@ -337,8 +344,8 @@
     {
       "sku": "US10",
       "brand": "ZYN",
+      "edition": "US",
       "name": "Cinnamon",
-      "zh": "肉桂",
       "line": "",
       "listedMg": 6,
       "flavorFamily": "other",
@@ -352,8 +359,8 @@
     {
       "sku": "US11",
       "brand": "ZYN",
+      "edition": "US",
       "name": "Menthol",
-      "zh": "薄荷醇",
       "line": "",
       "listedMg": 6,
       "flavorFamily": "mint",
@@ -367,8 +374,8 @@
     {
       "sku": "EU02",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Espressino",
-      "zh": "浓咖啡",
       "line": "Mini",
       "listedMg": 6,
       "flavorFamily": "other",
@@ -382,8 +389,8 @@
     {
       "sku": "EU03",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Bellini",
-      "zh": "鸡尾酒",
       "line": "Mini",
       "listedMg": 3,
       "flavorFamily": "other",
@@ -397,8 +404,8 @@
     {
       "sku": "EU04",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Spearmint",
-      "zh": "留兰香薄荷",
       "line": "Mini",
       "listedMg": 3,
       "flavorFamily": "mint",
@@ -412,8 +419,8 @@
     {
       "sku": "EU05",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Apple Mint",
-      "zh": "苹果薄荷",
       "line": "Mini",
       "listedMg": 3,
       "flavorFamily": "mint",
@@ -427,8 +434,8 @@
     {
       "sku": "EU06",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Cool Mint",
-      "zh": "冰薄荷",
       "line": "Mini",
       "listedMg": 3,
       "flavorFamily": "mint",
@@ -442,8 +449,8 @@
     {
       "sku": "EU08",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Icy Mint",
-      "zh": "冰冻薄荷",
       "line": "Classic",
       "listedMg": 12.5,
       "flavorFamily": "mint",
@@ -457,8 +464,8 @@
     {
       "sku": "EU11",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Cool Frost",
-      "zh": "冰霜薄荷",
       "line": "New Feel",
       "listedMg": 9,
       "flavorFamily": "ice",
@@ -472,8 +479,8 @@
     {
       "sku": "EU13",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Gentle Mint",
-      "zh": "温和薄荷",
       "line": "New Feel",
       "listedMg": 6.5,
       "flavorFamily": "mint",
@@ -487,8 +494,8 @@
     {
       "sku": "EU14",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Sour Ruby",
-      "zh": "酸红宝石",
       "line": "New Feel",
       "listedMg": 11,
       "flavorFamily": "other",
@@ -502,8 +509,8 @@
     {
       "sku": "EU15",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Exotic Mango",
-      "zh": "热带芒果",
       "line": "New Feel",
       "listedMg": 9,
       "flavorFamily": "fruit",
@@ -517,8 +524,8 @@
     {
       "sku": "EU16",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Black Cherry",
-      "zh": "黑樱桃",
       "line": "New Feel",
       "listedMg": 6,
       "flavorFamily": "fruit",
@@ -532,8 +539,8 @@
     {
       "sku": "EU17",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Pineapple Coconut",
-      "zh": "菠萝椰子",
       "line": "New Feel",
       "listedMg": 9,
       "flavorFamily": "fruit",
@@ -547,8 +554,8 @@
     {
       "sku": "EU18",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Banana Milkshake",
-      "zh": "香蕉奶昔",
       "line": "New Feel",
       "listedMg": 9,
       "flavorFamily": "other",
@@ -562,8 +569,8 @@
     {
       "sku": "EU19",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Cola Ice",
-      "zh": "可乐冰",
       "line": "New Feel",
       "listedMg": 11,
       "flavorFamily": "other",
@@ -577,8 +584,8 @@
     {
       "sku": "EU20",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Cool Blueberry",
-      "zh": "冰蓝莓",
       "line": "New Feel",
       "listedMg": 11,
       "flavorFamily": "fruit",
@@ -592,8 +599,8 @@
     {
       "sku": "EU21",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Cool Tropical",
-      "zh": "冰爽热带",
       "line": "New Feel",
       "listedMg": 11,
       "flavorFamily": "fruit",
@@ -607,8 +614,8 @@
     {
       "sku": "EU22",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Cool Mint",
-      "zh": "冰薄荷",
       "line": "New Feel",
       "listedMg": 11,
       "flavorFamily": "mint",
@@ -622,8 +629,8 @@
     {
       "sku": "EU23",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Apple Mint",
-      "zh": "苹果薄荷",
       "line": "Classic",
       "listedMg": 11,
       "flavorFamily": "mint",
@@ -637,8 +644,8 @@
     {
       "sku": "EU24",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Citrus",
-      "zh": "柑橘",
       "line": "New Feel",
       "listedMg": 9,
       "flavorFamily": "citrus",
@@ -652,8 +659,8 @@
     {
       "sku": "EU25",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Citrus",
-      "zh": "柑橘",
       "line": "New Feel",
       "listedMg": 11,
       "flavorFamily": "citrus",
@@ -667,8 +674,8 @@
     {
       "sku": "EU26",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Cucumber Lime",
-      "zh": "黄瓜青柠",
       "line": "New Feel",
       "listedMg": 6.5,
       "flavorFamily": "citrus",
@@ -682,8 +689,8 @@
     {
       "sku": "EU27",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Apple Mint",
-      "zh": "苹果薄荷",
       "line": "New Feel",
       "listedMg": 9,
       "flavorFamily": "mint",
@@ -697,8 +704,8 @@
     {
       "sku": "EU28",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Skittles",
-      "zh": "彩虹糖",
       "line": "Series 12",
       "listedMg": 11,
       "flavorFamily": "other",
@@ -712,8 +719,8 @@
     {
       "sku": "EU29",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Pink Lemon",
-      "zh": "粉红柠檬",
       "line": "Series 12",
       "listedMg": 11,
       "flavorFamily": "citrus",
@@ -727,8 +734,8 @@
     {
       "sku": "EU30",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Tropical Freeze",
-      "zh": "热带冰冻",
       "line": "Series 12",
       "listedMg": 15,
       "flavorFamily": "fruit",
@@ -742,8 +749,8 @@
     {
       "sku": "EU31",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Purple Chill",
-      "zh": "紫色寒意",
       "line": "Series 12",
       "listedMg": 9,
       "flavorFamily": "ice",
@@ -757,8 +764,8 @@
     {
       "sku": "EU32",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Cool Watermelon",
-      "zh": "冰西瓜",
       "line": "Series 12",
       "listedMg": 11,
       "flavorFamily": "fruit",
@@ -772,8 +779,8 @@
     {
       "sku": "EU33",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Straw Nana",
-      "zh": "草莓香蕉",
       "line": "Series 12",
       "listedMg": 9,
       "flavorFamily": "fruit",
@@ -787,8 +794,8 @@
     {
       "sku": "EU34",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Peach Bellini",
-      "zh": "桃子鸡尾酒",
       "line": "Series 12",
       "listedMg": 9,
       "flavorFamily": "other",
@@ -802,8 +809,8 @@
     {
       "sku": "EU35",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Fizzy Cola",
-      "zh": "气泡可乐",
       "line": "Series 12",
       "listedMg": 9,
       "flavorFamily": "other",
@@ -817,8 +824,8 @@
     {
       "sku": "EU36",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Honeydew",
-      "zh": "蜜露",
       "line": "Series 12",
       "listedMg": 9,
       "flavorFamily": "fruit",
@@ -832,8 +839,8 @@
     {
       "sku": "EU37",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Wintergreen",
-      "zh": "冬青",
       "line": "Series 12",
       "listedMg": 15,
       "flavorFamily": "mint",
@@ -847,8 +854,8 @@
     {
       "sku": "EU38",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Black Cherry",
-      "zh": "黑樱桃",
       "line": "Series 12",
       "listedMg": 9,
       "flavorFamily": "fruit",
@@ -862,8 +869,8 @@
     {
       "sku": "EU39",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Cherry Cola",
-      "zh": "车厘可乐",
       "line": "Series 12",
       "listedMg": 9,
       "flavorFamily": "other",
@@ -877,8 +884,8 @@
     {
       "sku": "EU40",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Strawberry Cake",
-      "zh": "草莓蛋糕",
       "line": "Series 20",
       "listedMg": 11,
       "flavorFamily": "other",
@@ -892,8 +899,8 @@
     {
       "sku": "EU41",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Grape Ice",
-      "zh": "葡萄冰",
       "line": "Series 20",
       "listedMg": 11,
       "flavorFamily": "fruit",
@@ -907,8 +914,8 @@
     {
       "sku": "EU42",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Melon",
-      "zh": "甜瓜",
       "line": "Series 20",
       "listedMg": 11,
       "flavorFamily": "fruit",
@@ -922,8 +929,8 @@
     {
       "sku": "EU43",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Watermelon Strawberry",
-      "zh": "西瓜草莓",
       "line": "Series 20",
       "listedMg": 11,
       "flavorFamily": "fruit",
@@ -937,8 +944,8 @@
     {
       "sku": "EU44",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Lychee Ice",
-      "zh": "荔枝冰",
       "line": "Series 20",
       "listedMg": 11,
       "flavorFamily": "fruit",
@@ -952,8 +959,8 @@
     {
       "sku": "EU45",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Forest Berry",
-      "zh": "森林莓果",
       "line": "Series 20",
       "listedMg": 11,
       "flavorFamily": "fruit",
@@ -967,8 +974,8 @@
     {
       "sku": "EU46",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Lemon Passionfruit",
-      "zh": "柠檬百香果",
       "line": "Series 20",
       "listedMg": 11,
       "flavorFamily": "citrus",
@@ -982,8 +989,8 @@
     {
       "sku": "EU47",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Gummy Bear",
-      "zh": "小熊软糖",
       "line": "Series 20",
       "listedMg": 11,
       "flavorFamily": "other",
@@ -997,8 +1004,8 @@
     {
       "sku": "EU48",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Violet Licorice",
-      "zh": "紫罗兰",
       "line": "Series 20",
       "listedMg": 9,
       "flavorFamily": "other",
@@ -1012,8 +1019,8 @@
     {
       "sku": "EU49",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Raspberry",
-      "zh": "树莓覆盆子",
       "line": "Series 20",
       "listedMg": 11,
       "flavorFamily": "fruit",
@@ -1027,8 +1034,8 @@
     {
       "sku": "EU50",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Peach Mango",
-      "zh": "桃子芒果",
       "line": "Series 20",
       "listedMg": 11,
       "flavorFamily": "fruit",
@@ -1042,8 +1049,8 @@
     {
       "sku": "EU51",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Orange Spritz",
-      "zh": "橙味汽水",
       "line": "Series 20",
       "listedMg": 11,
       "flavorFamily": "citrus",
@@ -1057,8 +1064,8 @@
     {
       "sku": "EU52",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Juicy Peach",
-      "zh": "多汁水蜜桃",
       "line": "Series 20",
       "listedMg": 11,
       "flavorFamily": "fruit",
@@ -1072,8 +1079,8 @@
     {
       "sku": "EU53",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Blackcurrant Ice",
-      "zh": "冰冻黑加伦",
       "line": "Series 20",
       "listedMg": 13.5,
       "flavorFamily": "fruit",
@@ -1087,8 +1094,8 @@
     {
       "sku": "EU54",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Lemon Tea",
-      "zh": "柠檬茶",
       "line": "Series 20",
       "listedMg": 11,
       "flavorFamily": "citrus",
@@ -1102,8 +1109,8 @@
     {
       "sku": "EU55",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Miami Mint",
-      "zh": "迈阿密薄荷",
       "line": "Series 20",
       "listedMg": 11,
       "flavorFamily": "mint",
@@ -1117,8 +1124,8 @@
     {
       "sku": "EU56",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Red Fruits",
-      "zh": "红色水果",
       "line": "Series 20",
       "listedMg": 9,
       "flavorFamily": "fruit",
@@ -1132,8 +1139,8 @@
     {
       "sku": "EU57",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Cool Mint Ice",
-      "zh": "酷薄荷冰",
       "line": "Series 20",
       "listedMg": 16.5,
       "flavorFamily": "mint",
@@ -1147,8 +1154,8 @@
     {
       "sku": "EU58",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Deep Freeze",
-      "zh": "深度冰冻",
       "line": "Series 20",
       "listedMg": 11,
       "flavorFamily": "ice",
@@ -1162,8 +1169,8 @@
     {
       "sku": "EU59",
       "brand": "ZYN",
+      "edition": "EU",
       "name": "Spearmint",
-      "zh": "留兰香薄荷",
       "line": "Series 20",
       "listedMg": 9,
       "flavorFamily": "mint",
@@ -1177,8 +1184,8 @@
     {
       "sku": "WF03",
       "brand": "White Fox",
+      "edition": null,
       "name": "Peppered Mint",
-      "zh": "胡椒薄荷",
       "line": "",
       "listedMg": 12,
       "flavorFamily": "mint",
@@ -1192,8 +1199,8 @@
     {
       "sku": "WF05",
       "brand": "White Fox",
+      "edition": null,
       "name": "Spearmint",
-      "zh": "留兰香薄荷",
       "line": "",
       "listedMg": 16,
       "flavorFamily": "mint",
@@ -1207,8 +1214,8 @@
     {
       "sku": "WF06",
       "brand": "White Fox",
+      "edition": null,
       "name": "Black Edition",
-      "zh": "黑色版",
       "line": "",
       "listedMg": 22.5,
       "flavorFamily": "other",
@@ -1222,8 +1229,8 @@
     {
       "sku": "PB02",
       "brand": "PABLO",
+      "edition": null,
       "name": "Mango Ice",
-      "zh": "芒果冰",
       "line": "",
       "listedMg": 50,
       "flavorFamily": "fruit",
@@ -1237,8 +1244,8 @@
     {
       "sku": "PB03",
       "brand": "PABLO",
+      "edition": null,
       "name": "Strawberry Cheesecake",
-      "zh": "草莓芝士蛋糕",
       "line": "",
       "listedMg": 50,
       "flavorFamily": "other",
@@ -1252,8 +1259,8 @@
     {
       "sku": "PB04",
       "brand": "PABLO",
+      "edition": null,
       "name": "Frosted Ice",
-      "zh": "冰霜",
       "line": "",
       "listedMg": 50,
       "flavorFamily": "ice",
@@ -1267,8 +1274,8 @@
     {
       "sku": "PB06",
       "brand": "PABLO",
+      "edition": null,
       "name": "Bubblegum",
-      "zh": "泡泡糖",
       "line": "",
       "listedMg": 50,
       "flavorFamily": "other",
@@ -1282,8 +1289,8 @@
     {
       "sku": "PB07",
       "brand": "PABLO",
+      "edition": null,
       "name": "Banana Ice",
-      "zh": "香蕉冰",
       "line": "",
       "listedMg": 50,
       "flavorFamily": "fruit",
@@ -1297,8 +1304,8 @@
     {
       "sku": "PB08",
       "brand": "PABLO",
+      "edition": null,
       "name": "Mocca",
-      "zh": "摩卡",
       "line": "",
       "listedMg": 50,
       "flavorFamily": "other",
@@ -1312,8 +1319,8 @@
     {
       "sku": "PB09",
       "brand": "PABLO",
+      "edition": null,
       "name": "Passion Fruit",
-      "zh": "百香果",
       "line": "",
       "listedMg": 50,
       "flavorFamily": "fruit",
@@ -1327,8 +1334,8 @@
     {
       "sku": "PB10",
       "brand": "PABLO",
+      "edition": null,
       "name": "Strawberry Lychee",
-      "zh": "草莓荔枝",
       "line": "",
       "listedMg": 50,
       "flavorFamily": "fruit",
@@ -1342,8 +1349,8 @@
     {
       "sku": "PB11",
       "brand": "PABLO",
+      "edition": null,
       "name": "Kiwi",
-      "zh": "奇异果",
       "line": "",
       "listedMg": 50,
       "flavorFamily": "fruit",
@@ -1357,8 +1364,8 @@
     {
       "sku": "PB12",
       "brand": "PABLO",
+      "edition": null,
       "name": "Pear",
-      "zh": "梨",
       "line": "",
       "listedMg": 50,
       "flavorFamily": "fruit",
@@ -1372,8 +1379,8 @@
     {
       "sku": "PB14",
       "brand": "PABLO",
+      "edition": null,
       "name": "X-Ice Cold",
-      "zh": "极冰",
       "line": "",
       "listedMg": 50,
       "flavorFamily": "ice",
@@ -1387,8 +1394,8 @@
     {
       "sku": "PB15",
       "brand": "PABLO",
+      "edition": null,
       "name": "Red",
-      "zh": "红色版",
       "line": "",
       "listedMg": 50,
       "flavorFamily": "other",
@@ -1402,8 +1409,8 @@
     {
       "sku": "KL03",
       "brand": "KILLA",
+      "edition": null,
       "name": "X-Cold Mint",
-      "zh": "极冰薄荷",
       "line": "",
       "listedMg": null,
       "flavorFamily": "mint",
@@ -1417,8 +1424,8 @@
     {
       "sku": "KL04",
       "brand": "KILLA",
+      "edition": null,
       "name": "Strawberry Lychee",
-      "zh": "草莓荔枝",
       "line": "",
       "listedMg": null,
       "flavorFamily": "fruit",
@@ -1432,8 +1439,8 @@
     {
       "sku": "KL05",
       "brand": "KILLA",
+      "edition": null,
       "name": "Grape Ice",
-      "zh": "葡萄冰",
       "line": "",
       "listedMg": null,
       "flavorFamily": "fruit",
@@ -1447,8 +1454,8 @@
     {
       "sku": "KL06",
       "brand": "KILLA",
+      "edition": null,
       "name": "Cola",
-      "zh": "可乐",
       "line": "",
       "listedMg": null,
       "flavorFamily": "other",
@@ -1462,8 +1469,8 @@
     {
       "sku": "KL07",
       "brand": "KILLA",
+      "edition": null,
       "name": "Watermelon",
-      "zh": "西瓜",
       "line": "",
       "listedMg": null,
       "flavorFamily": "fruit",
@@ -1477,8 +1484,8 @@
     {
       "sku": "KL09",
       "brand": "KILLA",
+      "edition": null,
       "name": "Melon",
-      "zh": "甜瓜",
       "line": "",
       "listedMg": null,
       "flavorFamily": "fruit",
@@ -1492,8 +1499,8 @@
     {
       "sku": "KL10",
       "brand": "KILLA",
+      "edition": null,
       "name": "Spearmint",
-      "zh": "留兰香薄荷",
       "line": "",
       "listedMg": null,
       "flavorFamily": "mint",
@@ -1507,8 +1514,8 @@
     {
       "sku": "KL11",
       "brand": "KILLA",
+      "edition": null,
       "name": "Pineapple",
-      "zh": "菠萝",
       "line": "",
       "listedMg": null,
       "flavorFamily": "fruit",
@@ -1522,8 +1529,8 @@
     {
       "sku": "KL12",
       "brand": "KILLA",
+      "edition": null,
       "name": "Apple",
-      "zh": "苹果",
       "line": "",
       "listedMg": null,
       "flavorFamily": "fruit",
@@ -1537,8 +1544,8 @@
     {
       "sku": "KL13",
       "brand": "KILLA",
+      "edition": null,
       "name": "Mango Ice",
-      "zh": "芒果冰",
       "line": "",
       "listedMg": null,
       "flavorFamily": "fruit",
@@ -1552,8 +1559,8 @@
     {
       "sku": "VL02",
       "brand": "VELO",
+      "edition": null,
       "name": "Ice Cool",
-      "zh": "冰凉",
       "line": "",
       "listedMg": null,
       "flavorFamily": "ice",
@@ -1567,8 +1574,8 @@
     {
       "sku": "VL03",
       "brand": "VELO",
+      "edition": null,
       "name": "Max Freeze",
-      "zh": "极冻",
       "line": "",
       "listedMg": null,
       "flavorFamily": "ice",
@@ -1582,8 +1589,8 @@
     {
       "sku": "VL05",
       "brand": "VELO",
+      "edition": null,
       "name": "Polar Mint",
-      "zh": "极地薄荷",
       "line": "White",
       "listedMg": null,
       "flavorFamily": "mint",
@@ -1597,8 +1604,8 @@
     {
       "sku": "VL06",
       "brand": "VELO",
+      "edition": null,
       "name": "Cool Storm",
-      "zh": "清凉风暴",
       "line": "",
       "listedMg": null,
       "flavorFamily": "ice",
@@ -1612,8 +1619,8 @@
     {
       "sku": "VL07",
       "brand": "VELO",
+      "edition": null,
       "name": "Max Freeze",
-      "zh": "极冻",
       "line": "",
       "listedMg": null,
       "flavorFamily": "ice",
@@ -1627,8 +1634,8 @@
     {
       "sku": "VL08",
       "brand": "VELO",
+      "edition": null,
       "name": "Royal Purple",
-      "zh": "皇家紫",
       "line": "",
       "listedMg": null,
       "flavorFamily": "other",
@@ -1642,8 +1649,8 @@
     {
       "sku": "VL09",
       "brand": "VELO",
+      "edition": null,
       "name": "Frosty Grapefruit",
-      "zh": "冰葡萄柚",
       "line": "",
       "listedMg": null,
       "flavorFamily": "citrus",
@@ -1657,8 +1664,8 @@
     {
       "sku": "VL10",
       "brand": "VELO",
+      "edition": null,
       "name": "Polar Mint",
-      "zh": "极地薄荷",
       "line": "Black",
       "listedMg": null,
       "flavorFamily": "mint",
@@ -1672,8 +1679,8 @@
     {
       "sku": "VL11",
       "brand": "VELO",
+      "edition": null,
       "name": "X-Freeze",
-      "zh": "极寒",
       "line": "",
       "listedMg": null,
       "flavorFamily": "ice",
@@ -1687,8 +1694,8 @@
     {
       "sku": "VL12",
       "brand": "VELO",
+      "edition": null,
       "name": "Bright Spearmint",
-      "zh": "鲜亮留兰香",
       "line": "",
       "listedMg": 6,
       "flavorFamily": "mint",
@@ -1702,8 +1709,8 @@
     {
       "sku": "VL13",
       "brand": "VELO",
+      "edition": null,
       "name": "Ice Berry",
-      "zh": "冰莓",
       "line": "",
       "listedMg": 10,
       "flavorFamily": "fruit",
@@ -1717,8 +1724,8 @@
     {
       "sku": "VL14",
       "brand": "VELO",
+      "edition": null,
       "name": "Tangled Berry",
-      "zh": "混合莓果",
       "line": "",
       "listedMg": 10,
       "flavorFamily": "fruit",
@@ -1732,8 +1739,8 @@
     {
       "sku": "VL18",
       "brand": "VELO",
+      "edition": null,
       "name": "Lime Flame",
-      "zh": "青柠火焰",
       "line": "",
       "listedMg": 10,
       "flavorFamily": "citrus",
@@ -1747,8 +1754,8 @@
     {
       "sku": "VL19",
       "brand": "VELO",
+      "edition": null,
       "name": "Zest Flame",
-      "zh": "柑橘火焰",
       "line": "",
       "listedMg": 10,
       "flavorFamily": "citrus",
@@ -1762,8 +1769,8 @@
     {
       "sku": "VL20",
       "brand": "VELO",
+      "edition": null,
       "name": "Orange Ice",
-      "zh": "香橙冰",
       "line": "",
       "listedMg": 10,
       "flavorFamily": "citrus",
@@ -1777,8 +1784,8 @@
     {
       "sku": "VL21",
       "brand": "VELO",
+      "edition": null,
       "name": "Strawberry Ice",
-      "zh": "草莓冰",
       "line": "",
       "listedMg": 10,
       "flavorFamily": "fruit",
@@ -1792,8 +1799,8 @@
     {
       "sku": "VL22",
       "brand": "VELO",
+      "edition": null,
       "name": "Cherry Ice",
-      "zh": "樱桃冰",
       "line": "",
       "listedMg": 10,
       "flavorFamily": "fruit",
@@ -1807,8 +1814,8 @@
     {
       "sku": "VL23",
       "brand": "VELO",
+      "edition": null,
       "name": "Freezing Peppermint",
-      "zh": "冰冻薄荷",
       "line": "",
       "listedMg": 10.9,
       "flavorFamily": "mint",
@@ -1822,8 +1829,8 @@
     {
       "sku": "VL24",
       "brand": "VELO",
+      "edition": null,
       "name": "Witty Spearmint",
-      "zh": "清新留兰香",
       "line": "",
       "listedMg": 11,
       "flavorFamily": "mint",
@@ -1837,8 +1844,8 @@
     {
       "sku": "VL25",
       "brand": "VELO",
+      "edition": null,
       "name": "Breezy Mango",
-      "zh": "清风芒果",
       "line": "",
       "listedMg": 11,
       "flavorFamily": "fruit",
@@ -1852,8 +1859,8 @@
     {
       "sku": "VL26",
       "brand": "VELO",
+      "edition": null,
       "name": "Crispy Peppermint",
-      "zh": "清脆薄荷",
       "line": "",
       "listedMg": 11,
       "flavorFamily": "mint",
@@ -1867,8 +1874,8 @@
     {
       "sku": "VL27",
       "brand": "VELO",
+      "edition": null,
       "name": "Icy Cherry",
-      "zh": "冰樱桃",
       "line": "",
       "listedMg": 12,
       "flavorFamily": "fruit",
@@ -1882,8 +1889,8 @@
     {
       "sku": "VL28",
       "brand": "VELO",
+      "edition": null,
       "name": "Orange Spark",
-      "zh": "香橙火花",
       "line": "",
       "listedMg": 14,
       "flavorFamily": "citrus",
@@ -1897,8 +1904,8 @@
     {
       "sku": "VL29",
       "brand": "VELO",
+      "edition": null,
       "name": "Wintry Watermelon",
-      "zh": "冬日西瓜",
       "line": "",
       "listedMg": 14,
       "flavorFamily": "fruit",
@@ -1912,8 +1919,8 @@
     {
       "sku": "VL30",
       "brand": "VELO",
+      "edition": null,
       "name": "Freezing Peppermint",
-      "zh": "冰冻薄荷",
       "line": "",
       "listedMg": 14,
       "flavorFamily": "mint",
@@ -1927,8 +1934,8 @@
     {
       "sku": "VL31",
       "brand": "VELO",
+      "edition": null,
       "name": "Peppermint Storm",
-      "zh": "薄荷风暴",
       "line": "",
       "listedMg": 14,
       "flavorFamily": "mint",
@@ -1942,8 +1949,8 @@
     {
       "sku": "VL32",
       "brand": "VELO",
+      "edition": null,
       "name": "Freezing Peppermint",
-      "zh": "冰冻薄荷",
       "line": "",
       "listedMg": 17,
       "flavorFamily": "mint",
@@ -1957,8 +1964,8 @@
     {
       "sku": "VL33",
       "brand": "VELO",
+      "edition": null,
       "name": "Mighty Peppermint Max",
-      "zh": "强劲薄荷MAX",
       "line": "",
       "listedMg": 17,
       "flavorFamily": "mint",

@@ -26,7 +26,7 @@
       "path": "https://pouchdesk.com/catalog.json"
     },
     {
-      "title": "PouchDesk Technical & Compliance Guides",
+      "title": "PouchDesk Technical & Compliance Guides (en, es, de, sv, pl)",
       "path": "https://pouchdesk.com/guides"
     }
   ],
@@ -42,8 +42,8 @@
         "fields": [
           { "name": "sku", "type": "string", "constraints": { "required": true, "unique": true } },
           { "name": "brand", "type": "string", "constraints": { "required": true } },
+          { "name": "edition", "type": "string" },
           { "name": "name", "type": "string", "constraints": { "required": true } },
-          { "name": "zh", "type": "string", "constraints": { "required": true } },
           { "name": "line", "type": "string" },
           { "name": "listedMg", "type": "number" },
           { "name": "flavorFamily", "type": "string", "constraints": { "required": true } },

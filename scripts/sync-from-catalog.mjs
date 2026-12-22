@@ -14,7 +14,7 @@ const normalizeStatus = raw => {
   return s.includes('production') || s.includes('out of stock') ? 'production_required' : 'availability_on_request'
 }
 
-// Upstream https://pouchdesk.com/catalog.json emits `verifyPackagingPhoto` (plus `edition`, `mgBasis`, `urlZh`).
+// Upstream https://pouchdesk.com/catalog.json emits `verifyPackagingPhoto`, `edition`, `mgBasis`, and `urls` (en/es/de/sv/pl).
 const rows = items.map(item => {
   for (const key of Object.keys(item)) {
     if (FORBIDDEN_KEY_RE.test(key)) throw new Error(`Compliance guard: forbidden pricing key "${key}" detected on ${item.sku}`)
@@ -22,11 +22,12 @@ const rows = items.map(item => {
   const cansPerPack = Number.isInteger(item.cansPerPack) ? item.cansPerPack : null
   const cansPerCarton = Number.isInteger(item.cansPerCarton) ? item.cansPerCarton : null
   const estimatedCartonKg = cansPerCarton ? Number(((cansPerCarton * 30) / 1000).toFixed(1)) : null
+  const edition = item.edition === 'US' || item.edition === 'EU' ? item.edition : null
   return {
     sku: String(item.sku),
     brand: String(item.brand),
+    edition,
     name: String(item.name),
-    zh: String(item.zh || ''),
     line: String(item.line || ''),
     listedMg: typeof item.listedMg === 'number' ? item.listedMg : null,
     flavorFamily: String(item.flavorFamily),
@@ -50,6 +51,7 @@ const csv = [headers.join(','), ...rows.map(r => headers.map(h => csvEscape(r[h]
 mkdirSync('data', { recursive: true })
 writeFileSync('data/packaging-specs.json', JSON.stringify({
   source: SOURCE_URL,
+  languages: Array.isArray(payload.languages) ? payload.languages : ['en', 'es', 'de', 'sv', 'pl'],
   syncedAt: new Date().toISOString(),
   count: rows.length,
   gramsPerCanEstimate: 30,

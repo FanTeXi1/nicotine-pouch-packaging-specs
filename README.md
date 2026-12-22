@@ -9,7 +9,7 @@ An open, unpriced, machine-readable reference dataset documenting SKU-level pack
 
 - **Live Upstream JSON Feed:** [`https://pouchdesk.com/catalog.json`](https://pouchdesk.com/catalog.json)
 - **Packaging & Carton Documentation:** [`https://pouchdesk.com/guide/packaging`](https://pouchdesk.com/guide/packaging)
-- **Technical Reference Library (EN/ZH):** [`https://pouchdesk.com/guides`](https://pouchdesk.com/guides)
+- **Technical Reference Library (`en`, `es`, `de`, `sv`, `pl`):** [`https://pouchdesk.com/guides`](https://pouchdesk.com/guides)
 
 > **Adult-Only & Non-Medical Notice:** This dataset documents B2B packaging, logistics, and labeling metadata for nicotine-containing oral products (WCO HS subheading `2404.91`). Nicotine is an addictive chemical. This repository makes no health, safety, or cessation claims and contains no unit pricing. Regulatory eligibility varies strictly by jurisdiction; verify local laws before importing or distributing any listed SKU.
 
@@ -59,9 +59,9 @@ Cross-border logistics teams, customs brokers, retail buyers, and packaging comp
 | :--- | :--- | :---: | :--- |
 | `sku` | `string` | No | Unique catalog identifier disambiguating edition and strength (e.g., `US04`, `EU06`, `VL15`) |
 | `brand` | `string` | No | Brand name (`ZYN`, `VELO`, `White Fox`, `PABLO`, `KILLA`) |
-| `name` | `string` | No | English flavor/variant name |
-| `zh` | `string` | No | Simplified Chinese variant name |
-| `line` | `string` | Yes | Regional or sub-line label (`Mini`, `Classic`, `New Feel`, `Series 12`, `Series 20`, `White`, `Black`, or `""`) |
+| `edition` | `string` | Yes | Regional edition code (`"US"`, `"EU"`, or `null` for non-ZYN global lines) |
+| `name` | `string` | No | Authentic English tin flavor/variant name preserved across all 5 storefront locales |
+| `line` | `string` | Yes | Sub-line label (`Mini`, `Classic`, `New Feel`, `Series 12`, `Series 20`, `White`, `Black`, or `""`) |
 | `listedMg` | `number` | Yes | Raw numeric mg value as listed on supplier sheets (`null` when unconfirmed; do not assume `mg/pouch` vs `mg/g`) |
 | `flavorFamily` | `string` | No | Standardized flavor bucket (`mint`, `fruit`, `citrus`, `ice`, `other`) |
 | `cansPerPack` | `integer` | Yes | Cans per retail sleeve/roll (`5` or `10`, or `null` when pending confirmation) |
@@ -69,7 +69,7 @@ Cross-border logistics teams, customs brokers, retail buyers, and packaging comp
 | `estimatedCartonKg` | `number` | Yes | Estimated carton gross weight in kg (`cansPerCarton * 0.03`, or `null` when `cansPerCarton` is `null`) |
 | `supplyStatus` | `string` | No | Catalog stock indicator (`production_required` or `availability_on_request`) |
 | `verifyArt` | `boolean` | No | `true` when packaging artwork requires live pre-shipment confirmation (`8` SKUs; mapped from upstream `verifyPackagingPhoto` in `pouchdesk.com/catalog.json`) |
-| `url` | `string` | No | Canonical English technical specification URL on `https://pouchdesk.com/products/<slug>` *(upstream `catalog.json` also exposes `edition`, `mgBasis`, and `urlZh`)* |
+| `url` | `string` | No | Canonical English technical specification URL on `https://pouchdesk.com/products/<slug>` *(upstream `catalog.json` also exposes `mgBasis` and `urls: { en, es, de, sv, pl }`)* |
 
 ---
 
@@ -82,7 +82,7 @@ import pandas as pd
 df = pd.read_csv("data/packaging-specs.csv")
 # Disambiguate shared-name variants across editions
 print(df[df["name"].isin(["Cool Mint", "Peppermint Storm"])][
-    ["sku", "brand", "line", "listedMg", "cansPerCarton", "estimatedCartonKg"]
+    ["sku", "brand", "edition", "line", "listedMg", "cansPerCarton", "estimatedCartonKg"]
 ])
 ```
 
@@ -94,7 +94,7 @@ node scripts/validate.mjs
 
 ---
 
-## Related Technical Guides
+## Related Technical Guides (`en`, `es`, `de`, `sv`, `pl`)
 
 - [mg/g vs mg/pouch Strength Conversion & Absorption](https://pouchdesk.com/guides/nicotine-strength-mg-per-gram-vs-pouch)
 - [Master Carton Weights & International Air Freight Guide](https://pouchdesk.com/guides/carton-weights-pallet-freight-calculator-guide)

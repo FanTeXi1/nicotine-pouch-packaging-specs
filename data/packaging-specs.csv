@@ -1,132 +1,132 @@
-sku,brand,name,zh,line,listedMg,flavorFamily,cansPerPack,cansPerCarton,estimatedCartonKg,supplyStatus,verifyArt,url
-EU09,ZYN,Lemon Spritz,柠檬汽水,New Feel,6.5,citrus,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-lemon-spritz-eu09
-VL15,VELO,Peppermint Storm,薄荷风暴,,10.9,mint,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-peppermint-storm-vl15
-PB05,PABLO,Grape Ice,葡萄冰,,50,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-grape-ice-pb05
-US05,ZYN,Wintergreen,冬青,,6,mint,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-wintergreen-us05
-VL04,VELO,Ruby Berry,红宝石莓,,,fruit,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-ruby-berry-vl04
-KL02,KILLA,Cold Mint,冰薄荷,,,mint,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-cold-mint-kl02
-EU12,ZYN,Dark Frost,黑暗冰霜,New Feel,11,ice,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-dark-frost-eu12
-WF02,White Fox,Slim Double Mint,纤细双重薄荷,,12,mint,10,500,15,availability_on_request,false,https://pouchdesk.com/products/white-fox-slim-double-mint-wf02
-VL17,VELO,Mango Flame,芒果火焰,,10,fruit,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-mango-flame-vl17
-WF04,White Fox,Mint,薄荷,,12,mint,10,500,15,availability_on_request,false,https://pouchdesk.com/products/white-fox-mint-wf04
-US04,ZYN,Cool Mint,冰薄荷,,6,mint,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-cool-mint-us04
-EU07,ZYN,Black Cherry,黑樱桃,Mini,6,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-black-cherry-eu07
-VL16,VELO,Crispy Peppermint,清脆薄荷,,10,mint,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-crispy-peppermint-vl16
-PB13,PABLO,Ice Cold,冰爽,,50,ice,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-ice-cold-pb13
-EU10,ZYN,Fresh Mint,新鲜薄荷,New Feel,6.5,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-fresh-mint-eu10
-KL08,KILLA,Blueberry,蓝莓,,,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-blueberry-kl08
-US02,ZYN,Citrus,柑橘,,6,citrus,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-citrus-us02
-US03,ZYN,Spearmint,留兰香薄荷,,6,mint,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-spearmint-us03
-US06,ZYN,Chill,清凉,,6,ice,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-chill-us06
-US07,ZYN,Smooth,柔和,,6,other,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-smooth-us07
-US08,ZYN,Peppermint,胡椒薄荷,,6,mint,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-peppermint-us08
-US09,ZYN,Coffee,咖啡,,6,other,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-coffee-us09
-US10,ZYN,Cinnamon,肉桂,,6,other,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-cinnamon-us10
-US11,ZYN,Menthol,薄荷醇,,6,mint,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-menthol-us11
-EU02,ZYN,Espressino,浓咖啡,Mini,6,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-espressino-eu02
-EU03,ZYN,Bellini,鸡尾酒,Mini,3,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-bellini-eu03
-EU04,ZYN,Spearmint,留兰香薄荷,Mini,3,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-spearmint-eu04
-EU05,ZYN,Apple Mint,苹果薄荷,Mini,3,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-apple-mint-eu05
-EU06,ZYN,Cool Mint,冰薄荷,Mini,3,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cool-mint-eu06
-EU08,ZYN,Icy Mint,冰冻薄荷,Classic,12.5,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-icy-mint-eu08
-EU11,ZYN,Cool Frost,冰霜薄荷,New Feel,9,ice,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cool-frost-eu11
-EU13,ZYN,Gentle Mint,温和薄荷,New Feel,6.5,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-gentle-mint-eu13
-EU14,ZYN,Sour Ruby,酸红宝石,New Feel,11,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-sour-ruby-eu14
-EU15,ZYN,Exotic Mango,热带芒果,New Feel,9,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-exotic-mango-eu15
-EU16,ZYN,Black Cherry,黑樱桃,New Feel,6,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-black-cherry-eu16
-EU17,ZYN,Pineapple Coconut,菠萝椰子,New Feel,9,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-pineapple-coconut-eu17
-EU18,ZYN,Banana Milkshake,香蕉奶昔,New Feel,9,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-banana-milkshake-eu18
-EU19,ZYN,Cola Ice,可乐冰,New Feel,11,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cola-ice-eu19
-EU20,ZYN,Cool Blueberry,冰蓝莓,New Feel,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cool-blueberry-eu20
-EU21,ZYN,Cool Tropical,冰爽热带,New Feel,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cool-tropical-eu21
-EU22,ZYN,Cool Mint,冰薄荷,New Feel,11,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cool-mint-eu22
-EU23,ZYN,Apple Mint,苹果薄荷,Classic,11,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-apple-mint-eu23
-EU24,ZYN,Citrus,柑橘,New Feel,9,citrus,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-citrus-eu24
-EU25,ZYN,Citrus,柑橘,New Feel,11,citrus,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-citrus-eu25
-EU26,ZYN,Cucumber Lime,黄瓜青柠,New Feel,6.5,citrus,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cucumber-lime-eu26
-EU27,ZYN,Apple Mint,苹果薄荷,New Feel,9,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-apple-mint-eu27
-EU28,ZYN,Skittles,彩虹糖,Series 12,11,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-skittles-eu28
-EU29,ZYN,Pink Lemon,粉红柠檬,Series 12,11,citrus,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-pink-lemon-eu29
-EU30,ZYN,Tropical Freeze,热带冰冻,Series 12,15,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-tropical-freeze-eu30
-EU31,ZYN,Purple Chill,紫色寒意,Series 12,9,ice,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-purple-chill-eu31
-EU32,ZYN,Cool Watermelon,冰西瓜,Series 12,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cool-watermelon-eu32
-EU33,ZYN,Straw Nana,草莓香蕉,Series 12,9,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-straw-nana-eu33
-EU34,ZYN,Peach Bellini,桃子鸡尾酒,Series 12,9,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-peach-bellini-eu34
-EU35,ZYN,Fizzy Cola,气泡可乐,Series 12,9,other,,,,availability_on_request,true,https://pouchdesk.com/products/zyn-fizzy-cola-eu35
-EU36,ZYN,Honeydew,蜜露,Series 12,9,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-honeydew-eu36
-EU37,ZYN,Wintergreen,冬青,Series 12,15,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-wintergreen-eu37
-EU38,ZYN,Black Cherry,黑樱桃,Series 12,9,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-black-cherry-eu38
-EU39,ZYN,Cherry Cola,车厘可乐,Series 12,9,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cherry-cola-eu39
-EU40,ZYN,Strawberry Cake,草莓蛋糕,Series 20,11,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-strawberry-cake-eu40
-EU41,ZYN,Grape Ice,葡萄冰,Series 20,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-grape-ice-eu41
-EU42,ZYN,Melon,甜瓜,Series 20,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-melon-eu42
-EU43,ZYN,Watermelon Strawberry,西瓜草莓,Series 20,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-watermelon-strawberry-eu43
-EU44,ZYN,Lychee Ice,荔枝冰,Series 20,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-lychee-ice-eu44
-EU45,ZYN,Forest Berry,森林莓果,Series 20,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-forest-berry-eu45
-EU46,ZYN,Lemon Passionfruit,柠檬百香果,Series 20,11,citrus,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-lemon-passionfruit-eu46
-EU47,ZYN,Gummy Bear,小熊软糖,Series 20,11,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-gummy-bear-eu47
-EU48,ZYN,Violet Licorice,紫罗兰,Series 20,9,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-violet-licorice-eu48
-EU49,ZYN,Raspberry,树莓覆盆子,Series 20,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-raspberry-eu49
-EU50,ZYN,Peach Mango,桃子芒果,Series 20,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-peach-mango-eu50
-EU51,ZYN,Orange Spritz,橙味汽水,Series 20,11,citrus,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-orange-spritz-eu51
-EU52,ZYN,Juicy Peach,多汁水蜜桃,Series 20,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-juicy-peach-eu52
-EU53,ZYN,Blackcurrant Ice,冰冻黑加伦,Series 20,13.5,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-blackcurrant-ice-eu53
-EU54,ZYN,Lemon Tea,柠檬茶,Series 20,11,citrus,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-lemon-tea-eu54
-EU55,ZYN,Miami Mint,迈阿密薄荷,Series 20,11,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-miami-mint-eu55
-EU56,ZYN,Red Fruits,红色水果,Series 20,9,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-red-fruits-eu56
-EU57,ZYN,Cool Mint Ice,酷薄荷冰,Series 20,16.5,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cool-mint-ice-eu57
-EU58,ZYN,Deep Freeze,深度冰冻,Series 20,11,ice,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-deep-freeze-eu58
-EU59,ZYN,Spearmint,留兰香薄荷,Series 20,9,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-spearmint-eu59
-WF03,White Fox,Peppered Mint,胡椒薄荷,,12,mint,10,500,15,availability_on_request,false,https://pouchdesk.com/products/white-fox-peppered-mint-wf03
-WF05,White Fox,Spearmint,留兰香薄荷,,16,mint,10,500,15,availability_on_request,true,https://pouchdesk.com/products/white-fox-spearmint-wf05
-WF06,White Fox,Black Edition,黑色版,,22.5,other,10,500,15,availability_on_request,false,https://pouchdesk.com/products/white-fox-black-edition-wf06
-PB02,PABLO,Mango Ice,芒果冰,,50,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-mango-ice-pb02
-PB03,PABLO,Strawberry Cheesecake,草莓芝士蛋糕,,50,other,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-strawberry-cheesecake-pb03
-PB04,PABLO,Frosted Ice,冰霜,,50,ice,10,500,15,availability_on_request,true,https://pouchdesk.com/products/pablo-frosted-ice-pb04
-PB06,PABLO,Bubblegum,泡泡糖,,50,other,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-bubblegum-pb06
-PB07,PABLO,Banana Ice,香蕉冰,,50,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-banana-ice-pb07
-PB08,PABLO,Mocca,摩卡,,50,other,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-mocca-pb08
-PB09,PABLO,Passion Fruit,百香果,,50,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-passion-fruit-pb09
-PB10,PABLO,Strawberry Lychee,草莓荔枝,,50,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-strawberry-lychee-pb10
-PB11,PABLO,Kiwi,奇异果,,50,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-kiwi-pb11
-PB12,PABLO,Pear,梨,,50,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-pear-pb12
-PB14,PABLO,X-Ice Cold,极冰,,50,ice,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-x-ice-cold-pb14
-PB15,PABLO,Red,红色版,,50,other,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-red-pb15
-KL03,KILLA,X-Cold Mint,极冰薄荷,,,mint,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-x-cold-mint-kl03
-KL04,KILLA,Strawberry Lychee,草莓荔枝,,,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-strawberry-lychee-kl04
-KL05,KILLA,Grape Ice,葡萄冰,,,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-grape-ice-kl05
-KL06,KILLA,Cola,可乐,,,other,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-cola-kl06
-KL07,KILLA,Watermelon,西瓜,,,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-watermelon-kl07
-KL09,KILLA,Melon,甜瓜,,,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-melon-kl09
-KL10,KILLA,Spearmint,留兰香薄荷,,,mint,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-spearmint-kl10
-KL11,KILLA,Pineapple,菠萝,,,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-pineapple-kl11
-KL12,KILLA,Apple,苹果,,,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-apple-kl12
-KL13,KILLA,Mango Ice,芒果冰,,,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-mango-ice-kl13
-VL02,VELO,Ice Cool,冰凉,,,ice,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-ice-cool-vl02
-VL03,VELO,Max Freeze,极冻,,,ice,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-max-freeze-vl03
-VL05,VELO,Polar Mint,极地薄荷,White,,mint,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-polar-mint-vl05
-VL06,VELO,Cool Storm,清凉风暴,,,ice,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-cool-storm-vl06
-VL07,VELO,Max Freeze,极冻,,,ice,10,240,7.2,availability_on_request,true,https://pouchdesk.com/products/velo-max-freeze-vl07
-VL08,VELO,Royal Purple,皇家紫,,,other,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-royal-purple-vl08
-VL09,VELO,Frosty Grapefruit,冰葡萄柚,,,citrus,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-frosty-grapefruit-vl09
-VL10,VELO,Polar Mint,极地薄荷,Black,,mint,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-polar-mint-vl10
-VL11,VELO,X-Freeze,极寒,,,ice,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-x-freeze-vl11
-VL12,VELO,Bright Spearmint,鲜亮留兰香,,6,mint,10,240,7.2,availability_on_request,true,https://pouchdesk.com/products/velo-bright-spearmint-vl12
-VL13,VELO,Ice Berry,冰莓,,10,fruit,10,240,7.2,availability_on_request,true,https://pouchdesk.com/products/velo-ice-berry-vl13
-VL14,VELO,Tangled Berry,混合莓果,,10,fruit,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-tangled-berry-vl14
-VL18,VELO,Lime Flame,青柠火焰,,10,citrus,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-lime-flame-vl18
-VL19,VELO,Zest Flame,柑橘火焰,,10,citrus,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-zest-flame-vl19
-VL20,VELO,Orange Ice,香橙冰,,10,citrus,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-orange-ice-vl20
-VL21,VELO,Strawberry Ice,草莓冰,,10,fruit,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-strawberry-ice-vl21
-VL22,VELO,Cherry Ice,樱桃冰,,10,fruit,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-cherry-ice-vl22
-VL23,VELO,Freezing Peppermint,冰冻薄荷,,10.9,mint,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-freezing-peppermint-vl23
-VL24,VELO,Witty Spearmint,清新留兰香,,11,mint,10,240,7.2,availability_on_request,true,https://pouchdesk.com/products/velo-witty-spearmint-vl24
-VL25,VELO,Breezy Mango,清风芒果,,11,fruit,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-breezy-mango-vl25
-VL26,VELO,Crispy Peppermint,清脆薄荷,,11,mint,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-crispy-peppermint-vl26
-VL27,VELO,Icy Cherry,冰樱桃,,12,fruit,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-icy-cherry-vl27
-VL28,VELO,Orange Spark,香橙火花,,14,citrus,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-orange-spark-vl28
-VL29,VELO,Wintry Watermelon,冬日西瓜,,14,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/velo-wintry-watermelon-vl29
-VL30,VELO,Freezing Peppermint,冰冻薄荷,,14,mint,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-freezing-peppermint-vl30
-VL31,VELO,Peppermint Storm,薄荷风暴,,14,mint,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-peppermint-storm-vl31
-VL32,VELO,Freezing Peppermint,冰冻薄荷,,17,mint,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-freezing-peppermint-vl32
-VL33,VELO,Mighty Peppermint Max,强劲薄荷MAX,,17,mint,10,240,7.2,availability_on_request,true,https://pouchdesk.com/products/velo-mighty-peppermint-max-vl33
+sku,brand,edition,name,line,listedMg,flavorFamily,cansPerPack,cansPerCarton,estimatedCartonKg,supplyStatus,verifyArt,url
+EU09,ZYN,EU,Lemon Spritz,New Feel,6.5,citrus,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-lemon-spritz-eu09
+VL15,VELO,,Peppermint Storm,,10.9,mint,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-peppermint-storm-vl15
+PB05,PABLO,,Grape Ice,,50,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-grape-ice-pb05
+US05,ZYN,US,Wintergreen,,6,mint,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-wintergreen-us05
+VL04,VELO,,Ruby Berry,,,fruit,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-ruby-berry-vl04
+KL02,KILLA,,Cold Mint,,,mint,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-cold-mint-kl02
+EU12,ZYN,EU,Dark Frost,New Feel,11,ice,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-dark-frost-eu12
+WF02,White Fox,,Slim Double Mint,,12,mint,10,500,15,availability_on_request,false,https://pouchdesk.com/products/white-fox-slim-double-mint-wf02
+VL17,VELO,,Mango Flame,,10,fruit,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-mango-flame-vl17
+WF04,White Fox,,Mint,,12,mint,10,500,15,availability_on_request,false,https://pouchdesk.com/products/white-fox-mint-wf04
+US04,ZYN,US,Cool Mint,,6,mint,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-cool-mint-us04
+EU07,ZYN,EU,Black Cherry,Mini,6,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-black-cherry-eu07
+VL16,VELO,,Crispy Peppermint,,10,mint,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-crispy-peppermint-vl16
+PB13,PABLO,,Ice Cold,,50,ice,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-ice-cold-pb13
+EU10,ZYN,EU,Fresh Mint,New Feel,6.5,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-fresh-mint-eu10
+KL08,KILLA,,Blueberry,,,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-blueberry-kl08
+US02,ZYN,US,Citrus,,6,citrus,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-citrus-us02
+US03,ZYN,US,Spearmint,,6,mint,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-spearmint-us03
+US06,ZYN,US,Chill,,6,ice,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-chill-us06
+US07,ZYN,US,Smooth,,6,other,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-smooth-us07
+US08,ZYN,US,Peppermint,,6,mint,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-peppermint-us08
+US09,ZYN,US,Coffee,,6,other,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-coffee-us09
+US10,ZYN,US,Cinnamon,,6,other,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-cinnamon-us10
+US11,ZYN,US,Menthol,,6,mint,5,540,16.2,production_required,false,https://pouchdesk.com/products/zyn-menthol-us11
+EU02,ZYN,EU,Espressino,Mini,6,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-espressino-eu02
+EU03,ZYN,EU,Bellini,Mini,3,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-bellini-eu03
+EU04,ZYN,EU,Spearmint,Mini,3,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-spearmint-eu04
+EU05,ZYN,EU,Apple Mint,Mini,3,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-apple-mint-eu05
+EU06,ZYN,EU,Cool Mint,Mini,3,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cool-mint-eu06
+EU08,ZYN,EU,Icy Mint,Classic,12.5,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-icy-mint-eu08
+EU11,ZYN,EU,Cool Frost,New Feel,9,ice,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cool-frost-eu11
+EU13,ZYN,EU,Gentle Mint,New Feel,6.5,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-gentle-mint-eu13
+EU14,ZYN,EU,Sour Ruby,New Feel,11,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-sour-ruby-eu14
+EU15,ZYN,EU,Exotic Mango,New Feel,9,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-exotic-mango-eu15
+EU16,ZYN,EU,Black Cherry,New Feel,6,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-black-cherry-eu16
+EU17,ZYN,EU,Pineapple Coconut,New Feel,9,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-pineapple-coconut-eu17
+EU18,ZYN,EU,Banana Milkshake,New Feel,9,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-banana-milkshake-eu18
+EU19,ZYN,EU,Cola Ice,New Feel,11,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cola-ice-eu19
+EU20,ZYN,EU,Cool Blueberry,New Feel,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cool-blueberry-eu20
+EU21,ZYN,EU,Cool Tropical,New Feel,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cool-tropical-eu21
+EU22,ZYN,EU,Cool Mint,New Feel,11,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cool-mint-eu22
+EU23,ZYN,EU,Apple Mint,Classic,11,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-apple-mint-eu23
+EU24,ZYN,EU,Citrus,New Feel,9,citrus,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-citrus-eu24
+EU25,ZYN,EU,Citrus,New Feel,11,citrus,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-citrus-eu25
+EU26,ZYN,EU,Cucumber Lime,New Feel,6.5,citrus,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cucumber-lime-eu26
+EU27,ZYN,EU,Apple Mint,New Feel,9,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-apple-mint-eu27
+EU28,ZYN,EU,Skittles,Series 12,11,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-skittles-eu28
+EU29,ZYN,EU,Pink Lemon,Series 12,11,citrus,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-pink-lemon-eu29
+EU30,ZYN,EU,Tropical Freeze,Series 12,15,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-tropical-freeze-eu30
+EU31,ZYN,EU,Purple Chill,Series 12,9,ice,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-purple-chill-eu31
+EU32,ZYN,EU,Cool Watermelon,Series 12,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cool-watermelon-eu32
+EU33,ZYN,EU,Straw Nana,Series 12,9,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-straw-nana-eu33
+EU34,ZYN,EU,Peach Bellini,Series 12,9,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-peach-bellini-eu34
+EU35,ZYN,EU,Fizzy Cola,Series 12,9,other,,,,availability_on_request,true,https://pouchdesk.com/products/zyn-fizzy-cola-eu35
+EU36,ZYN,EU,Honeydew,Series 12,9,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-honeydew-eu36
+EU37,ZYN,EU,Wintergreen,Series 12,15,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-wintergreen-eu37
+EU38,ZYN,EU,Black Cherry,Series 12,9,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-black-cherry-eu38
+EU39,ZYN,EU,Cherry Cola,Series 12,9,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cherry-cola-eu39
+EU40,ZYN,EU,Strawberry Cake,Series 20,11,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-strawberry-cake-eu40
+EU41,ZYN,EU,Grape Ice,Series 20,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-grape-ice-eu41
+EU42,ZYN,EU,Melon,Series 20,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-melon-eu42
+EU43,ZYN,EU,Watermelon Strawberry,Series 20,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-watermelon-strawberry-eu43
+EU44,ZYN,EU,Lychee Ice,Series 20,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-lychee-ice-eu44
+EU45,ZYN,EU,Forest Berry,Series 20,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-forest-berry-eu45
+EU46,ZYN,EU,Lemon Passionfruit,Series 20,11,citrus,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-lemon-passionfruit-eu46
+EU47,ZYN,EU,Gummy Bear,Series 20,11,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-gummy-bear-eu47
+EU48,ZYN,EU,Violet Licorice,Series 20,9,other,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-violet-licorice-eu48
+EU49,ZYN,EU,Raspberry,Series 20,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-raspberry-eu49
+EU50,ZYN,EU,Peach Mango,Series 20,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-peach-mango-eu50
+EU51,ZYN,EU,Orange Spritz,Series 20,11,citrus,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-orange-spritz-eu51
+EU52,ZYN,EU,Juicy Peach,Series 20,11,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-juicy-peach-eu52
+EU53,ZYN,EU,Blackcurrant Ice,Series 20,13.5,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-blackcurrant-ice-eu53
+EU54,ZYN,EU,Lemon Tea,Series 20,11,citrus,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-lemon-tea-eu54
+EU55,ZYN,EU,Miami Mint,Series 20,11,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-miami-mint-eu55
+EU56,ZYN,EU,Red Fruits,Series 20,9,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-red-fruits-eu56
+EU57,ZYN,EU,Cool Mint Ice,Series 20,16.5,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-cool-mint-ice-eu57
+EU58,ZYN,EU,Deep Freeze,Series 20,11,ice,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-deep-freeze-eu58
+EU59,ZYN,EU,Spearmint,Series 20,9,mint,,,,availability_on_request,false,https://pouchdesk.com/products/zyn-spearmint-eu59
+WF03,White Fox,,Peppered Mint,,12,mint,10,500,15,availability_on_request,false,https://pouchdesk.com/products/white-fox-peppered-mint-wf03
+WF05,White Fox,,Spearmint,,16,mint,10,500,15,availability_on_request,true,https://pouchdesk.com/products/white-fox-spearmint-wf05
+WF06,White Fox,,Black Edition,,22.5,other,10,500,15,availability_on_request,false,https://pouchdesk.com/products/white-fox-black-edition-wf06
+PB02,PABLO,,Mango Ice,,50,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-mango-ice-pb02
+PB03,PABLO,,Strawberry Cheesecake,,50,other,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-strawberry-cheesecake-pb03
+PB04,PABLO,,Frosted Ice,,50,ice,10,500,15,availability_on_request,true,https://pouchdesk.com/products/pablo-frosted-ice-pb04
+PB06,PABLO,,Bubblegum,,50,other,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-bubblegum-pb06
+PB07,PABLO,,Banana Ice,,50,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-banana-ice-pb07
+PB08,PABLO,,Mocca,,50,other,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-mocca-pb08
+PB09,PABLO,,Passion Fruit,,50,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-passion-fruit-pb09
+PB10,PABLO,,Strawberry Lychee,,50,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-strawberry-lychee-pb10
+PB11,PABLO,,Kiwi,,50,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-kiwi-pb11
+PB12,PABLO,,Pear,,50,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-pear-pb12
+PB14,PABLO,,X-Ice Cold,,50,ice,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-x-ice-cold-pb14
+PB15,PABLO,,Red,,50,other,10,500,15,availability_on_request,false,https://pouchdesk.com/products/pablo-red-pb15
+KL03,KILLA,,X-Cold Mint,,,mint,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-x-cold-mint-kl03
+KL04,KILLA,,Strawberry Lychee,,,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-strawberry-lychee-kl04
+KL05,KILLA,,Grape Ice,,,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-grape-ice-kl05
+KL06,KILLA,,Cola,,,other,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-cola-kl06
+KL07,KILLA,,Watermelon,,,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-watermelon-kl07
+KL09,KILLA,,Melon,,,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-melon-kl09
+KL10,KILLA,,Spearmint,,,mint,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-spearmint-kl10
+KL11,KILLA,,Pineapple,,,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-pineapple-kl11
+KL12,KILLA,,Apple,,,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-apple-kl12
+KL13,KILLA,,Mango Ice,,,fruit,10,500,15,availability_on_request,false,https://pouchdesk.com/products/killa-mango-ice-kl13
+VL02,VELO,,Ice Cool,,,ice,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-ice-cool-vl02
+VL03,VELO,,Max Freeze,,,ice,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-max-freeze-vl03
+VL05,VELO,,Polar Mint,White,,mint,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-polar-mint-vl05
+VL06,VELO,,Cool Storm,,,ice,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-cool-storm-vl06
+VL07,VELO,,Max Freeze,,,ice,10,240,7.2,availability_on_request,true,https://pouchdesk.com/products/velo-max-freeze-vl07
+VL08,VELO,,Royal Purple,,,other,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-royal-purple-vl08
+VL09,VELO,,Frosty Grapefruit,,,citrus,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-frosty-grapefruit-vl09
+VL10,VELO,,Polar Mint,Black,,mint,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-polar-mint-vl10
+VL11,VELO,,X-Freeze,,,ice,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-x-freeze-vl11
+VL12,VELO,,Bright Spearmint,,6,mint,10,240,7.2,availability_on_request,true,https://pouchdesk.com/products/velo-bright-spearmint-vl12
+VL13,VELO,,Ice Berry,,10,fruit,10,240,7.2,availability_on_request,true,https://pouchdesk.com/products/velo-ice-berry-vl13
+VL14,VELO,,Tangled Berry,,10,fruit,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-tangled-berry-vl14
+VL18,VELO,,Lime Flame,,10,citrus,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-lime-flame-vl18
+VL19,VELO,,Zest Flame,,10,citrus,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-zest-flame-vl19
+VL20,VELO,,Orange Ice,,10,citrus,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-orange-ice-vl20
+VL21,VELO,,Strawberry Ice,,10,fruit,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-strawberry-ice-vl21
+VL22,VELO,,Cherry Ice,,10,fruit,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-cherry-ice-vl22
+VL23,VELO,,Freezing Peppermint,,10.9,mint,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-freezing-peppermint-vl23
+VL24,VELO,,Witty Spearmint,,11,mint,10,240,7.2,availability_on_request,true,https://pouchdesk.com/products/velo-witty-spearmint-vl24
+VL25,VELO,,Breezy Mango,,11,fruit,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-breezy-mango-vl25
+VL26,VELO,,Crispy Peppermint,,11,mint,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-crispy-peppermint-vl26
+VL27,VELO,,Icy Cherry,,12,fruit,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-icy-cherry-vl27
+VL28,VELO,,Orange Spark,,14,citrus,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-orange-spark-vl28
+VL29,VELO,,Wintry Watermelon,,14,fruit,,,,availability_on_request,false,https://pouchdesk.com/products/velo-wintry-watermelon-vl29
+VL30,VELO,,Freezing Peppermint,,14,mint,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-freezing-peppermint-vl30
+VL31,VELO,,Peppermint Storm,,14,mint,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-peppermint-storm-vl31
+VL32,VELO,,Freezing Peppermint,,17,mint,10,240,7.2,availability_on_request,false,https://pouchdesk.com/products/velo-freezing-peppermint-vl32
+VL33,VELO,,Mighty Peppermint Max,,17,mint,10,240,7.2,availability_on_request,true,https://pouchdesk.com/products/velo-mighty-peppermint-max-vl33

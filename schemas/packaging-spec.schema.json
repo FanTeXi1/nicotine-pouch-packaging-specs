@@ -7,8 +7,9 @@
   "required": [
     "sku",
     "brand",
+    "edition",
     "name",
-    "zh",
+    "line",
     "listedMg",
     "flavorFamily",
     "cansPerPack",
@@ -29,11 +30,12 @@
       "type": "string",
       "enum": ["ZYN", "VELO", "White Fox", "PABLO", "KILLA"]
     },
-    "name": {
-      "type": "string",
-      "minLength": 1
+    "edition": {
+      "type": ["string", "null"],
+      "enum": ["US", "EU", null],
+      "description": "Regional edition indicator for ZYN SKUs (US or EU), null for non-ZYN brands."
     },
-    "zh": {
+    "name": {
       "type": "string",
       "minLength": 1
     },
@@ -72,7 +74,7 @@
     },
     "verifyArt": {
       "type": "boolean",
-      "description": "True when packaging photo must be confirmed before order fulfillment."
+      "description": "True when packaging photo must be confirmed before order fulfillment (mapped from upstream verifyPackagingPhoto)."
     },
     "url": {
       "type": "string",
