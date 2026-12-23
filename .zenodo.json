@@ -23,6 +23,11 @@
       "resource_type": "dataset"
     },
     {
+      "identifier": "https://pouchdesk.com/methodology",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote"
+    },
+    {
       "identifier": "https://pouchdesk.com/guides",
       "relation": "isDocumentedBy",
       "resource_type": "publication-technicalnote"

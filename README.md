@@ -1,5 +1,6 @@
 # Nicotine Pouch Packaging, Carton & Strength-Labeling Benchmark Dataset
 
+[![Validate Dataset](https://github.com/FanTeXi1/nicotine-pouch-packaging-specs/actions/workflows/validate.yml/badge.svg)](https://github.com/FanTeXi1/nicotine-pouch-packaging-specs/actions/workflows/validate.yml)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Code License: MIT](https://img.shields.io/badge/Code_License-MIT-blue.svg)](LICENSE-CODE)
 [![Schema: JSON 2020-12](https://img.shields.io/badge/Schema-JSON_2020--12-green.svg)](schemas/packaging-spec.schema.json)
@@ -8,6 +9,9 @@
 An open, unpriced, machine-readable reference dataset documenting SKU-level packaging counts, master carton gross-weight estimates, flavor taxonomies, and listed nicotine strength metadata across **131 oral nicotine pouch SKUs** spanning **5 global brands** (`ZYN`, `VELO`, `White Fox`, `PABLO`, `KILLA`).
 
 - **Live Upstream JSON Feed:** [`https://pouchdesk.com/catalog.json`](https://pouchdesk.com/catalog.json)
+- **Dataset Landing Page (Schema.org `Dataset`):** [`https://fantexi1.github.io/nicotine-pouch-packaging-specs/`](https://fantexi1.github.io/nicotine-pouch-packaging-specs/)
+- **Interactive B2B Calculators (Strength, Carton Freight, Compliance):** [`https://pouchdesk.com/tools`](https://pouchdesk.com/tools)
+- **Data Verification & Audit Methodology:** [`https://pouchdesk.com/methodology`](https://pouchdesk.com/methodology)
 - **Packaging & Carton Documentation:** [`https://pouchdesk.com/guide/packaging`](https://pouchdesk.com/guide/packaging)
 - **Technical Reference Library (`en`, `es`, `de`, `sv`, `pl`):** [`https://pouchdesk.com/guides`](https://pouchdesk.com/guides)
 
@@ -94,13 +98,17 @@ node scripts/validate.mjs
 
 ---
 
-## Related Technical Guides (`en`, `es`, `de`, `sv`, `pl`)
+## Related Tools, Regional Compliance & Technical Guides (`en`, `es`, `de`, `sv`, `pl`)
 
+- [Interactive Strength (`mg/g ↔ mg/pouch`), Free-Base pH & EU CLP Calculator](https://pouchdesk.com/tools/strength-converter)
+- [Interactive Master Carton & Air-Freight Volumetric Weight Calculator](https://pouchdesk.com/tools/carton-freight-calculator)
+- [2026 Jurisdiction Compliance Matrix & Eligible SKU Checker](https://pouchdesk.com/tools/compliance-checker)
 - [mg/g vs mg/pouch Strength Conversion & Absorption](https://pouchdesk.com/guides/nicotine-strength-mg-per-gram-vs-pouch)
 - [Master Carton Weights & International Air Freight Guide](https://pouchdesk.com/guides/carton-weights-pallet-freight-calculator-guide)
 - [US ZYN vs European ZYN Editions & SKU Comparison](https://pouchdesk.com/guides/zyn-us-vs-eu-editions-sku-comparison)
 - [B2B Packaging & Batch Code Verification Checklist](https://pouchdesk.com/guides/how-to-verify-authentic-packaging-batch-codes-b2b)
 - [Global Nicotine Pouch Regulations by Country (2026)](https://pouchdesk.com/guides/global-nicotine-pouch-regulations-by-country)
+- [Regional B2B Trade Guides: UK](https://pouchdesk.com/markets/uk) · [Sweden](https://pouchdesk.com/markets/sweden) · [Poland](https://pouchdesk.com/markets/poland) · [Switzerland](https://pouchdesk.com/markets/switzerland) · [CEE & Nordics](https://pouchdesk.com/markets/cee-nordics)
 
 ## Citation
 

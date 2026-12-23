@@ -26,6 +26,14 @@
       "path": "https://pouchdesk.com/catalog.json"
     },
     {
+      "title": "PouchDesk Data Verification & Audit Methodology",
+      "path": "https://pouchdesk.com/methodology"
+    },
+    {
+      "title": "PouchDesk Interactive B2B Calculators",
+      "path": "https://pouchdesk.com/tools"
+    },
+    {
       "title": "PouchDesk Technical & Compliance Guides (en, es, de, sv, pl)",
       "path": "https://pouchdesk.com/guides"
     }

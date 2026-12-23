@@ -6,10 +6,10 @@ authors:
   - name: "PouchDesk Technical Catalog Team"
     website: "https://pouchdesk.com"
 version: "1.0.0"
-date-released: "2026-12-22"
+date-released: "2026-12-23"
 license: CC-BY-4.0
 url: "https://pouchdesk.com/catalog.json"
-repository-code: "https://github.com/<org>/nicotine-pouch-packaging-specs"
+repository-code: "https://github.com/FanTeXi1/nicotine-pouch-packaging-specs"
 keywords:
   - nicotine pouches
   - packaging specifications
